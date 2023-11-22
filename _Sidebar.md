@@ -1,5 +1,5 @@
 [Wiki Home](https://github.com/43D/delegacia/wiki)
 #### [Endpoints](https://github.com/43D/delegacia/wiki#endpoints)
-* [Home Page](https://github.com/43D/delegacia/wiki/HomeEndpoint)
-* [Boletins](https://github.com/43D/delegacia/wiki/BoletinsEndpoint)
-* [Veiculos](https://github.com/43D/delegacia/wiki/VeiculosEndpoint)
+* [Home Page EndPoints](https://github.com/43D/delegacia/wiki/HomeEndpoint)
+* [Boletins EndPoints](https://github.com/43D/delegacia/wiki/BoletinsEndpoint)
+* [Veiculos EndPoints](https://github.com/43D/delegacia/wiki/VeiculosEndpoint)
