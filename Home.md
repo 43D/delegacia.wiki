@@ -7,12 +7,12 @@ Demonstração de API REST em Spring Boot
 
 ## Home Page
 Página inicial da API
-[Endpoint home](a)
+[Endpoint home](https://github.com/43D/delegacia/wiki/HomeEndpoint)
 
 ## Boletins de Furtos
 Você pode resgatar os boletins registrado no sistema
-[Endpoint home](a)
+[Endpoint home](https://github.com/43D/delegacia/wiki/BoletinsEndpoint)
 
 ## Veiculos
 Você pode resgatar os Veiculos registrado no sistema
-[Endpoint home](a)
+[Endpoint home](https://github.com/43D/delegacia/wiki/VeiculosEndpoint)
